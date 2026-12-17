@@ -1,6 +1,6 @@
 <div align="center">
 
-# Listening Forward: Next Patch Embedding Prediction Enables Scalable Audio Learners
+# Listening Forward: Next Patch Embedding Prediction Enables Scalable Audio Learners [ICLR 2027]
 
 Umberto Cappellazzo<sup>1</sup>, Xubo Liu<sup>2</sup>, Stavros Petridis<sup>1</sup>, Maja Pantic<sup>1</sup>
 
@@ -17,6 +17,7 @@ Umberto Cappellazzo<sup>1</sup>, Xubo Liu<sup>2</sup>, Stavros Petridis<sup>1</s
 
 ## 📰 News
 
+- **[12-2026]** NAPE has been accepted to ICLR 2027 and will be presented in San Francisco! 🌉
 - **[08-2026]** NAPE paper released on arXiv, along with the full code and pre-trained checkpoints.
 
 ---
